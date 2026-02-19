@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>(Nome Restaurante) — Pizzaria</title>
+  <!-- Tailwind Play CDN (rápido para protótipo) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <meta name="description" content="Landing page institucional - (Nome Restaurante). Pizzas artesanais, moderno e urbano." />
+  <style>
+    /* pequenas personalizações além do Tailwind */
+    .bg-hero {
+      background-image: url(https://pizzariatorre.com.br/wp-content/uploads/2023/07/banner-rodizio-pizza.jpg);
+      background-size: cover;
+      background-position: center;
+    }
+  </style>
+</head>
+<body class="bg-black text-white antialiased leading-relaxed">
+  <!-- Header -->
+  <header class="fixed inset-x-0 top-0 z-50 bg-black/60 backdrop-blur-sm">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <div class="text-red-600 font-extrabold text-xl tracking-wider">(Nome Restaurante)</div>
+        <nav class="hidden md:flex gap-6 text-sm text-gray-200">
+          <a href="#inicio" class="hover:text-red-500">Início</a>
+          <a href="#cardapio" class="hover:text-red-500">Cardápio</a>
+          <a href="#sobre" class="hover:text-red-500">Sobre</a>
+          <a href="#contato" class="hover:text-red-500">Contato</a>
+        </nav>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="#cardapio" class="hidden md:inline-block px-4 py-2 rounded-full bg-red-600 text-black font-semibold shadow-sm">Pedir Agora</a>
+        <button class="md:hidden p-2 rounded bg-white/5">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio" class="pt-20">
+    <!-- Hero -->
+    <section class="relative h-[66vh] md:h-[80vh] flex items-center bg-hero">
+      <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center gap-8">
+        <div class="w-full md:w-1/2">
+          <h1 class="text-4xl md:text-6xl font-extrabold leading-tight text-white">O sabor que domina a cidade.</h1>
+          <p class="mt-4 text-white-200 max-w-xl">Pizzas artesanais com ingredientes selecionados — massa fina, forno quente e muito sabor. Venha provar a combinação perfeita entre tradição e cidade.</p>
+          <div class="mt-6 flex gap-3">
+            <a href="#cardapio" class="px-5 py-3 rounded-full bg-red-600 text-black font-semibold shadow">Ver Cardápio</a>
+            <a href="https://wa.me/5591999999999" id="whatsapp-cta" class="px-5 py-3 rounded-full border border-white text-white font-semibold">Pedir pelo WhatsApp</a>
+          </div>
+        </div>
+        <div class=" invisible hidden md:block md:w-1/2">
+          <div class="rounded-2xl overflow-hidden shadow-2xl ring-1 ring-white/5">
+            <img src="https://diariodorio.com/wp-content/uploads/2020/07/daleopizzaria_20200710_144435_0.jpg" alt="Pizza" class="invisible w-full h-72 object-cover"/>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cardápio Destaques -->
+    <section id="cardapio" class="max-w-6xl mx-auto px-6 py-16">
+      <h2 class="text-3xl font-bold text-white">Destaques</h2>
+      <p class="text-gray-300 mt-2 max-w-2xl">Seleção das nossas pizzas mais pedidas — preparadas na hora para você.</p>
+
+      <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Card exemplo 1 -->
+        <article class="bg-[#0f0f0f] rounded-2xl overflow-hidden ring-1 ring-white/5">
+          <img src="https://www.foodandwine.com/thmb/7BpSJWDh1s-2M2ooRPHoy07apq4=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/mozzarella-pizza-margherita-FT-RECIPE0621-11fa41ceb1a5465d9036a23da87dd3d4.jpg" alt="Margherita" class="w-full h-44 object-cover"/>
+          <div class="p-4">
+            <h3 class="font-semibold text-lg">Margherita</h3>
+            <p class="text-gray-300 mt-2 text-sm">Tomate italiano, mussarela, manjericão fresco e finalização com azeite.</p>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="font-bold">R$ 39,90</span>
+              <a href="https://wa.me/5591999999999?text=Oi%20quero%20pedir%20a%20Margherita" class="px-3 py-2 rounded-full bg-red-600 text-black text-sm font-semibold">Pedir</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card exemplo 2 -->
+        <article class="bg-[#0f0f0f] rounded-2xl overflow-hidden ring-1 ring-white/5">
+          <img src="https://www.galbani.com.br/wp-content/uploads/2025/04/image-51.jpeg" alt="Pepperoni" class="w-full h-44 object-cover"/>
+          <div class="p-4">
+            <h3 class="font-semibold text-lg">Pepperoni Especial</h3>
+            <p class="text-gray-300 mt-2 text-sm">Fatias generosas de pepperoni e borda crocante.</p>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="font-bold">R$ 45,90</span>
+              <a href="https://wa.me/5591999999999?text=Oi%20quero%20pedir%20a%20Pepperoni%20Especial" class="px-3 py-2 rounded-full bg-red-600 text-black text-sm font-semibold">Pedir</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card exemplo 3 -->
+        <article class="bg-[#0f0f0f] rounded-2xl overflow-hidden ring-1 ring-white/5">
+          <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=6c7b8a9d0e1f2b3c4d5e6f7a8b9c0d1e" alt="Veggie" class="w-full h-44 object-cover"/>
+          <div class="p-4">
+            <h3 class="font-semibold text-lg">Veggie Urbana</h3>
+            <p class="text-gray-300 mt-2 text-sm">Legumes grelhados, queijo e pesto leve.</p>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="font-bold">R$ 42,90</span>
+              <a href="https://wa.me/5591999999999?text=Oi%20quero%20pedir%20a%20Veggie%20Urbana" class="px-3 py-2 rounded-full bg-red-600 text-black text-sm font-semibold">Pedir</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="bg-[#070707] py-16">
+      <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+        <div>
+          <h2 class="text-3xl font-bold">Sobre (Nome Restaurante)</h2>
+          <p class="text-gray-300 mt-4">Somos uma pizzaria urbana que combina técnicas artesanais com ingredientes selecionados. Nosso objetivo é entregar uma experiência rápida sem perder a qualidade do sabor.</p>
+          <ul class="mt-4 text-gray-300 space-y-2">
+            <li>• Massa fresca todos os dias</li>
+            <li>• Ingredientes locais e selecionados</li>
+            <li>• Entrega rápida e segura</li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=9a8b7c6d5e4f3a2b1c0d9e8f7a6b5c4d" alt="Pizzaiolo" class="w-full rounded-xl object-cover h-64" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato / Rodapé -->
+    <footer id="contato" class="py-12">
+      <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div>
+          <h3 class="text-xl font-bold text-red-600">(Nome Restaurante)</h3>
+          <p class="text-gray-300 mt-2">Endereço: Rua Exemplo, 123 — Bairro, Cidade</p>
+          <p class="text-gray-300 mt-1">Horário: Ter–Dom — 18:00–00:00</p>
+        </div>
+
+        <div>
+          <h4 class="font-semibold">Contato</h4>
+          <p class="text-gray-300 mt-2">WhatsApp: <a href="https://wa.me/5591999999999" class="text-red-600">(51) 9 9999-9999</a></p>
+          <p class="text-gray-300 mt-1">Instagram: <a href="#" class="text-red-600">@nomerestaurante</a></p>
+        </div>
+
+        <div>
+          <h4 class="font-semibold">Assine nossas novidades</h4>
+          <form class="mt-3 flex gap-2">
+            <input aria-label="email" type="email" placeholder="seu@email.com" class="w-full px-3 py-2 rounded bg-[#0b0b0b] border border-white/5" />
+            <button class="px-4 py-2 rounded bg-red-600 text-black font-semibold">Enviar</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="mt-10 border-t border-white/5 pt-8">
+        <div class="max-w-6xl mx-auto px-6 text-gray-400 text-sm flex items-center justify-between">
+          <div>© <span id="year"></span> (Nome Restaurante). Todos os direitos reservados.</div>
+          <div class="flex items-center gap-3">
+            <a href="#" class="text-red-600 text-sm">Facebook</a>
+            <a href="#" class="text-red-600 text-sm">Instagram</a>
+            <a href="#" class="text-red-600 text-sm">Twitter</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // script simples para o rodapé
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // pequenas melhorias: abrir whatsapp em nova aba
+    document.querySelectorAll('a[href^="https://wa.me"]').forEach(a => a.setAttribute('target','_blank'));
+  </script>
+</body>
+</html>
